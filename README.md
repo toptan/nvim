@@ -58,10 +58,10 @@ Normal mode only; the leader key is Space.
 
 | Key | Action |
 |-----|--------|
-| `<Esc>` | Clear search highlights and the match counter |
+| `<Esc>` | Clear search highlights |
 | `<Tab>` / `<S-Tab>` | Next / previous file buffer (open order, wraps; skips help, quickfix and terminal buffers) |
 | `<C-h>` / `<C-j>` / `<C-k>` / `<C-l>` | Go to the window left / below / above / right (same as `<C-w>h/j/k/l`, which still work; Normal mode only) |
-| `n` `N` `*` `#` `g*` `g#` | Native search jumps, plus a `[current/total]` counter right-aligned on the match's line |
+| `n` `N` `*` `#` `g*` `g#` | Native search jumps; the built-in `[current/total]` count shows on the command line |
 | `<leader>td` | Toggle all diagnostics (every buffer) |
 | `<leader>tt` | Toggle diagnostic virtual text at the end of the line (on by default) |
 | `<leader>tl` | Toggle diagnostic virtual lines below the code (off by default) |

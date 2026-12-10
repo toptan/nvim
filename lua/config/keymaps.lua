@@ -1,5 +1,9 @@
 -- General-purpose key mappings.
 
+vim.keymap.set("n", "<Esc>", "<Cmd>nohlsearch<CR>", {
+  desc = "Clear search highlights",
+})
+
 -- File buffers (listed, not help/quickfix/terminal/explorer) in the order
 -- they were opened; buffer numbers grow with every new buffer.
 local function file_buffers()
