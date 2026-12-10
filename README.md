@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Neovim 0.12 or newer (uses the built-in `catppuccin` colour scheme)
+- Neovim 0.13 or newer (uses the built-in `catppuccin` colour scheme)
 - [`lua-language-server`](https://github.com/LuaLS/lua-language-server) on `PATH`
   (`brew install lua-language-server`). Optional: without it Lua editing works as usual
   without language features, and `:checkhealth vim.lsp` reports it as missing.
