@@ -80,8 +80,11 @@ and lets tooling catch mistakes early.
 
 ## Technical Constraints
 
-- **Target runtime**: latest stable Neovim (0.12 or newer, required for
-  `vim.pack`). Nightly-only APIs MUST NOT be used.
+- **Target runtime**: latest stable Neovim (0.13 or newer). Nightly-only APIs
+  MUST NOT be used.
+- **Experimental features**: features Neovim marks as experimental (e.g.
+  `ui2`) are not recommended. Using one SHOULD be justified in the feature's
+  plan. Tree-sitter, which Principle I names, is an accepted exception.
 - **Platform**: macOS is the primary platform; platform-specific code MUST be
   guarded so it does not fail elsewhere.
 - **Plugin lockfile**: `nvim-pack-lock.json` is machine-local and is not
@@ -113,4 +116,4 @@ and lets tooling catch mistakes early.
 - Compliance is reviewed whenever a plan is produced and whenever Neovim is
   upgraded to a new minor version (to revisit Principle I).
 
-**Version**: 1.0.0 | **Ratified**: 2026-11-18 | **Last Amended**: 2026-11-18
+**Version**: 1.2.0 | **Ratified**: 2026-11-18 | **Last Amended**: 2026-12-11
